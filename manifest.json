@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "শরীয়তপুর বুকিং",
+  "short_name": "শরীয়তপুর বুকিং",
+  "description": "আপনার হাতের মুঠোয় সেবা",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#075e54",
+  "theme_color": "#075e54",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/seba.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
